@@ -1,0 +1,14 @@
+{% extends 'layout.html' %}
+{% block title %}
+  {{ title }}
+{% endblock %}
+
+{% block content %}
+  <hr>
+  <h2>My Favorite Sports (for loop)</h2>
+  <ol>
+    {% for sport in sports %}
+      <li>{{ sport }}</li>
+    {% endfor %}
+  </ol>
+{% endblock %}
