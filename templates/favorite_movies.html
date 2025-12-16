@@ -1,0 +1,14 @@
+{% extends 'layout.html' %}
+{% block title %}
+  {{ title }}
+{% endblock %}
+
+{% block content %}
+  <hr>
+  <h2>My Favorite movies (for loop)</h2>
+  <ol>
+    {% for movie in movies %}
+      <li>{{ movie }}</li>
+    {% endfor %}
+  </ol>
+{% endblock %}
